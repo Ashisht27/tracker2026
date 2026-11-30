@@ -60,11 +60,12 @@ def main():
             r = None
         if lid not in ids:
             print(f"! status for unknown lead {lid}")
-        win = max([x for x in (r, d) if x], key=lambda x: x.get("at", ""), default=None)
+        # page copy first so a tie keeps the page version (no needless rewrite)
+        win = max([x for x in (d, r) if x], key=lambda x: x.get("at", ""), default=None)
         if not win:
             continue
         merged[lid] = win
-        if win is not d:
+        if win is not d and win != d:
             w = {"op": "set", "collection": "status", "doc_id": lid, "data": win}
             if lid in db and db[lid]["version"]:
                 w["if_version"] = db[lid]["version"]
@@ -88,6 +89,10 @@ def main():
               f"{len(set(pids) - ids)} only on the page (kept)")
         if missing_pdf:
             print(f"  {len(missing_pdf)} new leads have no PDF uploaded yet")
+        if len(new) + len(changed) > 20:
+            print(f"  ! {len(new)} new + {len(changed)} changed is more than 20: NOT writing leads_line.js."
+                  " Check that the page copy is the latest version before republishing.")
+            new, changed = [], []
         if new or changed:
             keep = [l for l in page if l["id"] not in ids]
             line = "const LEADS = " + json.dumps(leads + keep, ensure_ascii=False) + ";"

@@ -4804,7 +4804,9 @@
   "r": 4.8,
   "rv": 997,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 85,
+  "tr": "A"
  },
  {
   "id": "2bTkRnvDMjbb8doA",
@@ -4823,7 +4825,9 @@
   "r": 4.8,
   "rv": 972,
   "t": "clinic",
-  "ch": 1
+  "ch": 1,
+  "sc": 60,
+  "tr": "B"
  },
  {
   "id": "zbTkRihZUfE_dhyI",
@@ -4842,7 +4846,9 @@
   "r": 4.5,
   "rv": 917,
   "t": "coaching",
-  "ch": 1
+  "ch": 1,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "RN4DsR2nr8OqaAHE",
@@ -4861,7 +4867,9 @@
   "r": 4.8,
   "rv": 901,
   "t": "coaching",
-  "ch": 1
+  "ch": 1,
+  "sc": 45,
+  "tr": "C"
  },
  {
   "id": "0bTkR29cYLPEN2gk",
@@ -4880,7 +4888,9 @@
   "r": 4.8,
   "rv": 890,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "O4DsRZGXW0bM31zI",
@@ -4899,7 +4909,9 @@
   "r": 4.9,
   "rv": 874,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "O4DsRsr_jTQ8evWQ",
@@ -4918,7 +4930,9 @@
   "r": 4.7,
   "rv": 851,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "O4DsRXojOREJzkiw",
@@ -4937,7 +4951,9 @@
   "r": 4.9,
   "rv": 800,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "1bTkRAHh2qpB_9y0",
@@ -4956,7 +4972,9 @@
   "r": 4.8,
   "rv": 751,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 70,
+  "tr": "A"
  },
  {
   "id": "zbTkRVWQAiD_mou0",
@@ -4975,7 +4993,9 @@
   "r": 4.9,
   "rv": 741,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 78,
+  "tr": "A"
  },
  {
   "id": "N4DsR2zb8t05dl2M",
@@ -4994,7 +5014,9 @@
   "r": 4.8,
   "rv": 736,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "P4DsRjnpgQtIDzzc",
@@ -5013,7 +5035,9 @@
   "r": 4.9,
   "rv": 706,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 74,
+  "tr": "A"
  },
  {
   "id": "DwjsRAz5nYDntcaM",
@@ -5032,7 +5056,9 @@
   "r": 4.9,
   "rv": 695,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "1bTkRFMjxylfHgvA",
@@ -5051,7 +5077,9 @@
   "r": 4.9,
   "rv": 672,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "y1bTkRcolpw4a6dc",
@@ -5070,7 +5098,9 @@
   "r": 5.0,
   "rv": 624,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 78,
+  "tr": "A"
  },
  {
   "id": "0bTkRRWj3ZG4TA8o",
@@ -5089,7 +5119,9 @@
   "r": 4.7,
   "rv": 623,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "VN4DsRP8au1W0BHo",
@@ -5108,7 +5140,9 @@
   "r": 4.9,
   "rv": 552,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "1bTkRiO09N74KIsE",
@@ -5127,7 +5161,9 @@
   "r": 4.8,
   "rv": 545,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 85,
+  "tr": "A"
  },
  {
   "id": "W0bTkRcXubkj8i8g",
@@ -5146,7 +5182,9 @@
   "r": 4.9,
   "rv": 524,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "P4DsR6ZtZwnLvJUY",
@@ -5165,7 +5203,9 @@
   "r": 5.0,
   "rv": 516,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 85,
+  "tr": "A"
  },
  {
   "id": "xN4DsRyhQ8MkJlcs",
@@ -5184,7 +5224,9 @@
   "r": 5.0,
   "rv": 512,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 82,
+  "tr": "A"
  },
  {
   "id": "0bTkRLopN8BcuftA",
@@ -5203,7 +5245,9 @@
   "r": 4.3,
   "rv": 507,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "1bTkRp2XN5WWgQ8Y",
@@ -5222,7 +5266,9 @@
   "r": 4.8,
   "rv": 487,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "P4DsRmWuzmAc3vqs",
@@ -5241,7 +5287,9 @@
   "r": 4.8,
   "rv": 463,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "LBwjsRSibJv8N9AY",
@@ -5260,7 +5308,9 @@
   "r": 4.8,
   "rv": 439,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 85,
+  "tr": "A"
  },
  {
   "id": "R1bTkR4H5tXzKY5E",
@@ -5279,7 +5329,9 @@
   "r": 4.8,
   "rv": 415,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "3bTkR_rAlpPgdtrA",
@@ -5298,7 +5350,9 @@
   "r": 4.9,
   "rv": 404,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "BwjsR4g6awHmzwJ4",
@@ -5317,7 +5371,9 @@
   "r": 4.8,
   "rv": 403,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 85,
+  "tr": "A"
  },
  {
   "id": "1bTkRByzteUSJzGM",
@@ -5336,7 +5392,9 @@
   "r": 4.8,
   "rv": 388,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 87,
+  "tr": "A"
  },
  {
   "id": "zbTkRex8ySu1MJ1g",
@@ -5355,7 +5413,9 @@
   "r": 4.7,
   "rv": 376,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 87,
+  "tr": "A"
  },
  {
   "id": "1bTkR059ck0sW_Q0",
@@ -5374,7 +5434,9 @@
   "r": 4.8,
   "rv": 372,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 80,
+  "tr": "A"
  },
  {
   "id": "BwjsRuL7YGM2H5w0",
@@ -5393,7 +5455,9 @@
   "r": 5.0,
   "rv": 367,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 82,
+  "tr": "A"
  },
  {
   "id": "1bTkRkFbVxEnzFVk",
@@ -5412,7 +5476,9 @@
   "r": 4.9,
   "rv": 365,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 87,
+  "tr": "A"
  },
  {
   "id": "1bTkRYoPXYh2H9LU",
@@ -5431,7 +5497,9 @@
   "r": 4.9,
   "rv": 363,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "_wjsRoG9GS8i329Y",
@@ -5450,7 +5518,9 @@
   "r": 4.9,
   "rv": 362,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 82,
+  "tr": "A"
  },
  {
   "id": "N4DsR3qZFOLwQeZM",
@@ -5469,7 +5539,9 @@
   "r": 4.8,
   "rv": 344,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "qwjsRIFvTx3TSoeg",
@@ -5488,7 +5560,9 @@
   "r": 4.9,
   "rv": 334,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 82,
+  "tr": "A"
  },
  {
   "id": "O4DsRXvClhCvM9b4",
@@ -5507,7 +5581,9 @@
   "r": 4.8,
   "rv": 331,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "1bTkRcWQzKeCJG6w",
@@ -5526,7 +5602,9 @@
   "r": 4.6,
   "rv": 331,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 81,
+  "tr": "A"
  },
  {
   "id": "O4DsRrC6lrtNFUvw",
@@ -5545,7 +5623,9 @@
   "r": 4.6,
   "rv": 330,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "1bTkR1zTA_Ze0wao",
@@ -5564,7 +5644,9 @@
   "r": 4.9,
   "rv": 330,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 80,
+  "tr": "A"
  },
  {
   "id": "C1bTkRPRN11N5u_8",
@@ -5583,7 +5665,9 @@
   "r": 4.9,
   "rv": 319,
   "t": "coaching",
-  "ch": 1
+  "ch": 1,
+  "sc": 58,
+  "tr": "B"
  },
  {
   "id": "zbTkRm9IFd5h2I28",
@@ -5602,7 +5686,9 @@
   "r": 4.8,
   "rv": 312,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "N4DsRUFK7E8ttbIA",
@@ -5621,7 +5707,9 @@
   "r": 4.9,
   "rv": 308,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 80,
+  "tr": "A"
  },
  {
   "id": "DwjsRZslQZYMnhqE",
@@ -5640,7 +5728,9 @@
   "r": 4.1,
   "rv": 306,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 76,
+  "tr": "A"
  },
  {
   "id": "S2bTkRDXNlBOZuJk",
@@ -5659,7 +5749,9 @@
   "r": 4.6,
   "rv": 290,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 84,
+  "tr": "A"
  },
  {
   "id": "M4DsRvyX_IRUV47A",
@@ -5678,7 +5770,9 @@
   "r": 5.0,
   "rv": 281,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 87,
+  "tr": "A"
  },
  {
   "id": "M1bTkRLEFrJBxoyw",
@@ -5697,7 +5791,9 @@
   "r": 4.9,
   "rv": 261,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 82,
+  "tr": "A"
  },
  {
   "id": "N4DsR5OCfxzCMNMU",
@@ -5716,7 +5812,9 @@
   "r": 4.8,
   "rv": 257,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "0bTkRSZxBvvad_ig",
@@ -5735,7 +5833,9 @@
   "r": 5.0,
   "rv": 256,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "5M4DsRYhXk5WygsA",
@@ -5754,7 +5854,9 @@
   "r": 4.8,
   "rv": 238,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 80,
+  "tr": "A"
  },
  {
   "id": "R4DsRlqt5nrI5Tfk",
@@ -5773,7 +5875,9 @@
   "r": 5.0,
   "rv": 235,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "y1bTkRmh5E4Wcphw",
@@ -5792,7 +5896,9 @@
   "r": 4.9,
   "rv": 232,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 82,
+  "tr": "A"
  },
  {
   "id": "N4DsRc6ddc7ID8IU",
@@ -5811,7 +5917,9 @@
   "r": 4.4,
   "rv": 231,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 84,
+  "tr": "A"
  },
  {
   "id": "N4DsRLdAroLbrEAw",
@@ -5830,7 +5938,9 @@
   "r": 4.9,
   "rv": 223,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 85,
+  "tr": "A"
  },
  {
   "id": "1bTkRIgT6_nd2koY",
@@ -5849,7 +5959,9 @@
   "r": 5.0,
   "rv": 219,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 87,
+  "tr": "A"
  },
  {
   "id": "1bTkRmYl8oUa4Jqc",
@@ -5868,7 +5980,9 @@
   "r": 4.9,
   "rv": 217,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "1bTkRJrT243qJhvQ",
@@ -5887,7 +6001,9 @@
   "r": 4.7,
   "rv": 216,
   "t": "coaching",
-  "ch": 1
+  "ch": 1,
+  "sc": 58,
+  "tr": "B"
  },
  {
   "id": "1bTkRy5yHvXwgQb8",
@@ -5906,7 +6022,9 @@
   "r": 4.7,
   "rv": 207,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "S1bTkRU3usWzfg1s",
@@ -5925,7 +6043,9 @@
   "r": 4.2,
   "rv": 201,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 74,
+  "tr": "A"
  },
  {
   "id": "0bTkRLjMDL9WWe6s",
@@ -5944,7 +6064,9 @@
   "r": 4.2,
   "rv": 200,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 84,
+  "tr": "A"
  },
  {
   "id": "1bTkRo8rJsqn0cHg",
@@ -5963,7 +6085,9 @@
   "r": 4.7,
   "rv": 197,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 80,
+  "tr": "A"
  },
  {
   "id": "1bTkRTsKKV4x3awg",
@@ -5982,7 +6106,9 @@
   "r": 4.9,
   "rv": 197,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 90,
+  "tr": "A"
  },
  {
   "id": "DwjsR65MQ4u5VzFo",
@@ -6001,7 +6127,9 @@
   "r": 4.9,
   "rv": 195,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 82,
+  "tr": "A"
  },
  {
   "id": "1bTkRvqwUNN4MVTo",
@@ -6020,7 +6148,9 @@
   "r": 4.8,
   "rv": 192,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 87,
+  "tr": "A"
  },
  {
   "id": "21bTkRygyHTlwIv4",
@@ -6039,7 +6169,9 @@
   "r": 5.0,
   "rv": 190,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "P4DsR_sEw4SeUgL8",
@@ -6058,7 +6190,9 @@
   "r": 4.8,
   "rv": 183,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 87,
+  "tr": "A"
  },
  {
   "id": "1bTkRYibUTUwxoGU",
@@ -6077,7 +6211,9 @@
   "r": 4.9,
   "rv": 178,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "2bTkR1LMEXXs_K5M",
@@ -6096,7 +6232,9 @@
   "r": 4.4,
   "rv": 177,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 81,
+  "tr": "A"
  },
  {
   "id": "N4DsR96zk_zsq5e0",
@@ -6115,7 +6253,9 @@
   "r": 4.3,
   "rv": 173,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 84,
+  "tr": "A"
  },
  {
   "id": "O1bTkRDrSXArCUC4",
@@ -6134,7 +6274,9 @@
   "r": 4.9,
   "rv": 170,
   "t": "other",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "zbTkRhax1cI1noQ4",
@@ -6153,7 +6295,9 @@
   "r": 4.9,
   "rv": 158,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 83,
+  "tr": "A"
  },
  {
   "id": "P4DsRSsNONtlVVyE",
@@ -6172,7 +6316,9 @@
   "r": 5.0,
   "rv": 151,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 80,
+  "tr": "A"
  },
  {
   "id": "zbTkRGceBYcSIMN8",
@@ -6191,7 +6337,9 @@
   "r": 4.7,
   "rv": 141,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "zbTkRMQQ5Eafy0DA",
@@ -6210,7 +6358,9 @@
   "r": 4.9,
   "rv": 141,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 76,
+  "tr": "A"
  },
  {
   "id": "RM4DsRxzjzOsZayI",
@@ -6229,7 +6379,9 @@
   "r": 4.6,
   "rv": 140,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 68,
+  "tr": "B"
  },
  {
   "id": "T4DsRNaPJ3CCZgOs",
@@ -6248,7 +6400,9 @@
   "r": 4.7,
   "rv": 136,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "T4DsRZw7yownoGms",
@@ -6267,7 +6421,9 @@
   "r": 4.7,
   "rv": 133,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 76,
+  "tr": "A"
  },
  {
   "id": "1bTkRZLFe78IY3qc",
@@ -6286,7 +6442,9 @@
   "r": 4.8,
   "rv": 131,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 76,
+  "tr": "A"
  },
  {
   "id": "BwjsRkwnuw5nfFmg",
@@ -6305,7 +6463,9 @@
   "r": 4.9,
   "rv": 130,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 77,
+  "tr": "A"
  },
  {
   "id": "R4DsRzo6iZrs2i_8",
@@ -6324,7 +6484,9 @@
   "r": 4.6,
   "rv": 129,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "S2bTkRRnrqAVtheM",
@@ -6343,7 +6505,9 @@
   "r": 4.8,
   "rv": 126,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "BwjsROHDHgF5owpk",
@@ -6362,7 +6526,9 @@
   "r": 4.9,
   "rv": 124,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 77,
+  "tr": "A"
  },
  {
   "id": "zbTkRLpUl6gyE_Dw",
@@ -6381,7 +6547,9 @@
   "r": 4.8,
   "rv": 121,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 74,
+  "tr": "A"
  },
  {
   "id": "1bTkR309H5vKCr5s",
@@ -6400,7 +6568,9 @@
   "r": 4.8,
   "rv": 120,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 77,
+  "tr": "A"
  },
  {
   "id": "O4DsRNncNk_RWXIA",
@@ -6419,7 +6589,9 @@
   "r": 4.5,
   "rv": 118,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 73,
+  "tr": "A"
  },
  {
   "id": "P4DsRQfUVuNVpBsk",
@@ -6438,7 +6610,9 @@
   "r": 5.0,
   "rv": 112,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "R4DsR48gAFboCQRA",
@@ -6457,7 +6631,9 @@
   "r": 5.0,
   "rv": 109,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 82,
+  "tr": "A"
  },
  {
   "id": "BwjsRGi94nSx_anI",
@@ -6476,7 +6652,9 @@
   "r": 4.9,
   "rv": 108,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 77,
+  "tr": "A"
  },
  {
   "id": "N4DsRLx1fVRnhOrk",
@@ -6495,7 +6673,9 @@
   "r": 5.0,
   "rv": 108,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "O4DsRkYtmP17xrNU",
@@ -6514,7 +6694,9 @@
   "r": 4.9,
   "rv": 107,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "a_wjsRvsyDTZxGqQ",
@@ -6533,7 +6715,9 @@
   "r": 4.5,
   "rv": 106,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 71,
+  "tr": "A"
  },
  {
   "id": "T4DsREcHRTmP3gSg",
@@ -6552,7 +6736,9 @@
   "r": 4.9,
   "rv": 105,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "O4DsR03oXa9AS0zQ",
@@ -6571,7 +6757,9 @@
   "r": 5.0,
   "rv": 102,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "N4DsRRFOEMJG3jiE",
@@ -6590,7 +6778,9 @@
   "r": 4.8,
   "rv": 99,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "0bTkRZyz3pDIzz2M",
@@ -6609,7 +6799,9 @@
   "r": 4.1,
   "rv": 96,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 63,
+  "tr": "B"
  },
  {
   "id": "VP4DsRyVnhUayN3w",
@@ -6628,7 +6820,9 @@
   "r": 4.7,
   "rv": 95,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 76,
+  "tr": "A"
  },
  {
   "id": "k3bTkRtWvfy0PyK8",
@@ -6647,7 +6841,9 @@
   "r": 4.7,
   "rv": 93,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "dN4DsRcByFoCfk9Q",
@@ -6666,7 +6862,9 @@
   "r": 4.9,
   "rv": 93,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "1bTkR9Q5A3SNiPgs",
@@ -6685,7 +6883,9 @@
   "r": 4.7,
   "rv": 91,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 76,
+  "tr": "A"
  },
  {
   "id": "1bTkRxhnmmt22tSU",
@@ -6704,7 +6904,9 @@
   "r": 4.6,
   "rv": 91,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 73,
+  "tr": "A"
  },
  {
   "id": "T4DsRDxMGPa_A4A0",
@@ -6723,7 +6925,9 @@
   "r": 5.0,
   "rv": 90,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "zbTkRof6TOOgVEkU",
@@ -6742,7 +6946,9 @@
   "r": 4.6,
   "rv": 89,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 76,
+  "tr": "A"
  },
  {
   "id": "N4DsRbY3Vz2HraeA",
@@ -6761,7 +6967,9 @@
   "r": 5.0,
   "rv": 89,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "zbTkRcrTZVHZCue8",
@@ -6780,7 +6988,9 @@
   "r": 4.7,
   "rv": 88,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "1bTkRjPmU8MdTw2o",
@@ -6799,7 +7009,9 @@
   "r": 4.7,
   "rv": 88,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "zbTkR9_9XA4zkCNo",
@@ -6818,7 +7030,9 @@
   "r": 5.0,
   "rv": 87,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 79,
+  "tr": "A"
  },
  {
   "id": "0bTkRm9rBX_6cf7s",
@@ -6837,7 +7051,9 @@
   "r": 4.5,
   "rv": 84,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 66,
+  "tr": "B"
  },
  {
   "id": "N4DsR1p9dAphSwek",
@@ -6856,7 +7072,9 @@
   "r": 4.7,
   "rv": 79,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "1bTkRBJBuXwfgFZY",
@@ -6875,7 +7093,9 @@
   "r": 5.0,
   "rv": 79,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 76,
+  "tr": "A"
  },
  {
   "id": "VwjsRD_v8_x270do",
@@ -6894,7 +7114,9 @@
   "r": 4.9,
   "rv": 77,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 74,
+  "tr": "A"
  },
  {
   "id": "0bTkRXeXDM00awCc",
@@ -6913,7 +7135,9 @@
   "r": 4.8,
   "rv": 76,
   "t": "coaching",
-  "ch": 1
+  "ch": 1,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "BwjsRGVhB1DF0lS0",
@@ -6932,7 +7156,9 @@
   "r": 4.4,
   "rv": 74,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 71,
+  "tr": "A"
  },
  {
   "id": "1bTkRp52JsA77QC8",
@@ -6951,7 +7177,9 @@
   "r": 4.9,
   "rv": 74,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 82,
+  "tr": "A"
  },
  {
   "id": "1bTkRkxhnjJCDraE",
@@ -6970,7 +7198,9 @@
   "r": 4.5,
   "rv": 65,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "rwjsRSe8Np9QOGrQ",
@@ -6989,7 +7219,9 @@
   "r": 5.0,
   "rv": 63,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 74,
+  "tr": "A"
  },
  {
   "id": "zbTkR6TmOJbfrw8k",
@@ -7008,7 +7240,9 @@
   "r": 4.4,
   "rv": 61,
   "t": "other",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "T4DsRlpjg_KLXeVY",
@@ -7027,7 +7261,9 @@
   "r": 4.9,
   "rv": 61,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 77,
+  "tr": "A"
  },
  {
   "id": "i1bTkRVH_LE7gTlg",
@@ -7046,7 +7282,9 @@
   "r": 5.0,
   "rv": 61,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "N4DsR4CVfRxBZlRU",
@@ -7065,7 +7303,9 @@
   "r": 4.7,
   "rv": 59,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 76,
+  "tr": "A"
  },
  {
   "id": "T4DsRdi9UD9u1aZ8",
@@ -7084,7 +7324,9 @@
   "r": 4.9,
   "rv": 59,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 74,
+  "tr": "A"
  },
  {
   "id": "N4DsR7JYMlLQe3BA",
@@ -7103,7 +7345,9 @@
   "r": 5.0,
   "rv": 58,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 74,
+  "tr": "A"
  },
  {
   "id": "a1bTkRyUsNOY9ifc",
@@ -7122,7 +7366,9 @@
   "r": 4.7,
   "rv": 57,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "3bTkRxNH9hcxxa04",
@@ -7141,7 +7387,9 @@
   "r": 4.9,
   "rv": 55,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "61bTkRuYdHZSd45Y",
@@ -7160,7 +7408,9 @@
   "r": 4.4,
   "rv": 53,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 74,
+  "tr": "A"
  },
  {
   "id": "1bTkROox9BdaI5nY",
@@ -7179,7 +7429,9 @@
   "r": 4.8,
   "rv": 52,
   "t": "clinic",
-  "ch": 1
+  "ch": 1,
+  "sc": 54,
+  "tr": "B"
  },
  {
   "id": "tM4DsRqwzj7gHyTA",
@@ -7198,7 +7450,9 @@
   "r": 5.0,
   "rv": 52,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 77,
+  "tr": "A"
  },
  {
   "id": "e1bTkRrHTsxozyIg",
@@ -7217,7 +7471,9 @@
   "r": 4.7,
   "rv": 48,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "P4DsRdmgMN7JRkI8",
@@ -7236,7 +7492,9 @@
   "r": 4.9,
   "rv": 37,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 65,
+  "tr": "B"
  },
  {
   "id": "T4DsRr81oC26D9S8",
@@ -7255,7 +7513,9 @@
   "r": 4.9,
   "rv": 37,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "T4DsR7a1WGOguULQ",
@@ -7274,7 +7534,9 @@
   "r": 4.8,
   "rv": 36,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "N4DsRB5tygCL7238",
@@ -7293,7 +7555,9 @@
   "r": 4.3,
   "rv": 36,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 63,
+  "tr": "B"
  },
  {
   "id": "DwjsRp2Xa3He9Ctg",
@@ -7312,7 +7576,9 @@
   "r": 5.0,
   "rv": 36,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "LbDkRL7dZdvGbg10",
@@ -7331,7 +7597,9 @@
   "r": 4.6,
   "rv": 36,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "3bTkRu_1X2IqYCA4",
@@ -7350,7 +7618,9 @@
   "r": 5.0,
   "rv": 30,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 66,
+  "tr": "B"
  },
  {
   "id": "BP4DsRu3aTjTXk08",
@@ -7369,7 +7639,9 @@
   "r": 5.0,
   "rv": 30,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 62,
+  "tr": "B"
  },
  {
   "id": "LbDkRGT0WkbYQ7DA",
@@ -7388,7 +7660,9 @@
   "r": 4.9,
   "rv": 30,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "DwjsR7apaNkJxZPc",
@@ -7407,7 +7681,9 @@
   "r": 4.6,
   "rv": 28,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "3bTkRmZadvsiYO1E",
@@ -7426,7 +7702,9 @@
   "r": 4.7,
   "rv": 26,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 66,
+  "tr": "B"
  },
  {
   "id": "3bTkRKkAGjN9EHCQ",
@@ -7445,7 +7723,9 @@
   "r": 5.0,
   "rv": 25,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 66,
+  "tr": "B"
  },
  {
   "id": "AwjsRcO4KyNtUiH4",
@@ -7464,7 +7744,9 @@
   "r": 4.7,
   "rv": 25,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "BwjsROtFjPEhMuP8",
@@ -7483,7 +7765,9 @@
   "r": 4.2,
   "rv": 25,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 53,
+  "tr": "B"
  },
  {
   "id": "1bTkRl4k_D5zCu_A",
@@ -7502,7 +7786,9 @@
   "r": 4.4,
   "rv": 24,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 56,
+  "tr": "B"
  },
  {
   "id": "BwjsRAVdae4afVcQ",
@@ -7521,7 +7807,9 @@
   "r": 4.7,
   "rv": 24,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "zbTkRTT8Lk6FUBl0",
@@ -7540,7 +7828,9 @@
   "r": 5.0,
   "rv": 23,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 66,
+  "tr": "B"
  },
  {
   "id": "P4DsRCRDlxtf0_OI",
@@ -7559,7 +7849,9 @@
   "r": 5.0,
   "rv": 23,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "O1bTkRIg3SESxU2Q",
@@ -7578,7 +7870,9 @@
   "r": 4.8,
   "rv": 23,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "N4DsR6TJVFisy2Pw",
@@ -7597,7 +7891,9 @@
   "r": 5.0,
   "rv": 20,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 69,
+  "tr": "B"
  },
  {
   "id": "T4DsRYBMxkR9r8gw",
@@ -7616,7 +7912,9 @@
   "r": 5.0,
   "rv": 19,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 54,
+  "tr": "B"
  },
  {
   "id": "P4DsRBvFXEc1f5bs",
@@ -7635,7 +7933,9 @@
   "r": 4.6,
   "rv": 18,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 56,
+  "tr": "B"
  },
  {
   "id": "9R4DsRpWeSUWqcEg",
@@ -7654,7 +7954,9 @@
   "r": 4.4,
   "rv": 17,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "2bTkRU4PZe03oxs4",
@@ -7673,7 +7975,9 @@
   "r": 5.0,
   "rv": 17,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 52,
+  "tr": "B"
  },
  {
   "id": "P4DsR7ugBDAte9HQ",
@@ -7692,7 +7996,9 @@
   "r": 5.0,
   "rv": 13,
   "t": "coaching",
-  "ch": 1
+  "ch": 1,
+  "sc": 33,
+  "tr": "C"
  },
  {
   "id": "1bTkR7mY6uN3CRn8",
@@ -7711,7 +8017,9 @@
   "r": 4.6,
   "rv": 13,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 54,
+  "tr": "B"
  },
  {
   "id": "_wjsR_Hzjc6vHtmw",
@@ -7730,7 +8038,9 @@
   "r": 4.9,
   "rv": 11,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 60,
+  "tr": "B"
  },
  {
   "id": "P4DsR20kG_24md8w",
@@ -7749,7 +8059,9 @@
   "r": 5.0,
   "rv": 10,
   "t": "coaching",
-  "ch": 1
+  "ch": 1,
+  "sc": 33,
+  "tr": "C"
  },
  {
   "id": "DwjsRFA6RSa1XcWA",
@@ -7768,7 +8080,9 @@
   "r": 5.0,
   "rv": 10,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "N4DsRx7jrfoLpKxU",
@@ -7787,7 +8101,9 @@
   "r": 3.9,
   "rv": 9,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 53,
+  "tr": "B"
  },
  {
   "id": "P4DsRpYkiiHHfGR0",
@@ -7806,7 +8122,9 @@
   "r": 4.7,
   "rv": 7,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 58,
+  "tr": "B"
  },
  {
   "id": "1bTkRGqkNgg8yeVc",
@@ -7825,7 +8143,9 @@
   "r": 5.0,
   "rv": 6,
   "t": "coaching",
-  "ch": 1
+  "ch": 1,
+  "sc": 33,
+  "tr": "C"
  },
  {
   "id": "AwjsRwscBDnuVHbw",
@@ -7844,7 +8164,9 @@
   "r": 4.8,
   "rv": 6,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "1bTkRqo9yQ7jELfQ",
@@ -7863,7 +8185,9 @@
   "r": 4.2,
   "rv": 5,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 53,
+  "tr": "B"
  },
  {
   "id": "zbTkRIVce2uOyf60",
@@ -7882,7 +8206,9 @@
   "r": 5.0,
   "rv": 5,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "aharashtra440013",
@@ -7901,7 +8227,9 @@
   "r": 4.9,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 47,
+  "tr": "C"
  },
  {
   "id": "aharashtra440002",
@@ -7920,7 +8248,9 @@
   "r": 4.7,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "tarPradesh226012",
@@ -7939,7 +8269,9 @@
   "r": 5.0,
   "rv": 0,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "tarPradesh226001",
@@ -7958,7 +8290,9 @@
   "r": 4.7,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "aharashtra441111",
@@ -7977,7 +8311,9 @@
   "r": 4.7,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "aharashtra441501",
@@ -7996,7 +8332,9 @@
   "r": 4.7,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 47,
+  "tr": "C"
  },
  {
   "id": "tarPradesh226030",
@@ -8015,7 +8353,9 @@
   "r": 5.0,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "aRajasthan302020",
@@ -8034,7 +8374,9 @@
   "r": 4.9,
   "rv": 0,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "tarPradesh226003",
@@ -8053,7 +8395,9 @@
   "r": 4.9,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "aharashtra440012",
@@ -8072,7 +8416,9 @@
   "r": 4.5,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 40,
+  "tr": "C"
  },
  {
   "id": "rJkwR4pvfR9jd6rs",
@@ -8091,7 +8437,9 @@
   "r": 0.0,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 40,
+  "tr": "C"
  },
  {
   "id": "aharashtra440001",
@@ -8110,7 +8458,9 @@
   "r": 4.7,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "aharashtra440015",
@@ -8129,7 +8479,9 @@
   "r": 4.9,
   "rv": 0,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 47,
+  "tr": "C"
  },
  {
   "id": "NK4cRH59IQwo0sR8",
@@ -9953,7 +10305,9 @@
   "r": 5.0,
   "rv": 892,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "v54gRuopRbOEjNTA",
@@ -9972,7 +10326,9 @@
   "r": 5.0,
   "rv": 803,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "F_54gRM6gPlv8aXk",
@@ -9991,7 +10347,9 @@
   "r": 4.8,
   "rv": 778,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "NK4cRrDKd06RxU5Y",
@@ -10010,7 +10368,9 @@
   "r": 4.9,
   "rv": 665,
   "t": "other",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "l54gR0wWn96BLe8Q",
@@ -10029,7 +10389,9 @@
   "r": 5.0,
   "rv": 576,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "wK4cRheFrnC8KSa4",
@@ -10048,7 +10410,9 @@
   "r": 4.7,
   "rv": 561,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "754gResM_xUj8FPA",
@@ -10067,7 +10431,9 @@
   "r": 4.8,
   "rv": 547,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "2_QIYR4TIXKiHxGw",
@@ -10086,7 +10452,9 @@
   "r": 4.9,
   "rv": 501,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 70,
+  "tr": "A"
  },
  {
   "id": "HQIYR56YOfaFfGjw",
@@ -10105,7 +10473,9 @@
   "r": 5.0,
   "rv": 455,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 56,
+  "tr": "B"
  },
  {
   "id": "5QIYRCWAz2EJ_OBk",
@@ -10124,7 +10494,9 @@
   "r": 4.9,
   "rv": 344,
   "t": "other",
-  "ch": 0
+  "ch": 0,
+  "sc": 47,
+  "tr": "C"
  },
  {
   "id": "TBQIYRDDFvSIMUIw",
@@ -10143,7 +10515,9 @@
   "r": 4.8,
   "rv": 282,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 80,
+  "tr": "A"
  },
  {
   "id": "754gRxGen6elz2JQ",
@@ -10162,7 +10536,9 @@
   "r": 5.0,
   "rv": 272,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "zK4cRf8Cf3UOMa8c",
@@ -10181,7 +10557,9 @@
   "r": 5.0,
   "rv": 249,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "MK4cR3lyysW9J0_I",
@@ -10200,7 +10578,9 @@
   "r": 4.8,
   "rv": 249,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "AQIYREObwqH8Qkbo",
@@ -10219,7 +10599,9 @@
   "r": 4.9,
   "rv": 213,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 80,
+  "tr": "A"
  },
  {
   "id": "3BQIYRbjtCh_7N7E",
@@ -10238,7 +10620,9 @@
   "r": 5.0,
   "rv": 209,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "AQIYR29YoXx42jGg",
@@ -10257,7 +10641,9 @@
   "r": 4.9,
   "rv": 208,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "754gRTAW_KhLGDnQ",
@@ -10276,7 +10662,9 @@
   "r": 5.0,
   "rv": 195,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "HQIYR1yMvkGFEDg4",
@@ -10295,7 +10683,9 @@
   "r": 4.9,
   "rv": 188,
   "t": "fitness",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "Z754gRXn5lGqqp_c",
@@ -10314,7 +10704,9 @@
   "r": 4.9,
   "rv": 185,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "TK4cRZ5dMqP0upww",
@@ -10333,7 +10725,9 @@
   "r": 5.0,
   "rv": 184,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "DQIYRfuRJAOzz9e0",
@@ -10352,7 +10746,9 @@
   "r": 4.7,
   "rv": 174,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "TK4cRw_TF0RE3pYc",
@@ -10371,7 +10767,9 @@
   "r": 5.0,
   "rv": 172,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "1K4cRVDqyuvTK690",
@@ -10390,7 +10788,9 @@
   "r": 5.0,
   "rv": 168,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "MK4cR1usKphUm1tM",
@@ -10409,7 +10809,9 @@
   "r": 4.9,
   "rv": 165,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 75,
+  "tr": "A"
  },
  {
   "id": "PK4cRniqE499FcDU",
@@ -10428,7 +10830,9 @@
   "r": 5.0,
   "rv": 153,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 73,
+  "tr": "A"
  },
  {
   "id": "HQIYRHMPDLtXqCiY",
@@ -10447,7 +10851,9 @@
   "r": 5.0,
   "rv": 151,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "BQIYR7OugrGTZNrU",
@@ -10466,7 +10872,9 @@
   "r": 4.9,
   "rv": 132,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "BQIYRnxJf1yiCKN0",
@@ -10485,7 +10893,9 @@
   "r": 4.9,
   "rv": 130,
   "t": "fitness",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "654gRgBWpe6b1368",
@@ -10504,7 +10914,9 @@
   "r": 4.9,
   "rv": 126,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "NK4cRTxFNlmGSh8k",
@@ -10523,7 +10935,9 @@
   "r": 5.0,
   "rv": 121,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "bBQIYRYIuQ8SdUWE",
@@ -10542,7 +10956,9 @@
   "r": 4.9,
   "rv": 115,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "NK4cR1RbiRVoV_4U",
@@ -10561,7 +10977,9 @@
   "r": 4.9,
   "rv": 113,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "zK4cRJpVK4dtIHO4",
@@ -10580,7 +10998,9 @@
   "r": 4.9,
   "rv": 109,
   "t": "other",
-  "ch": 0
+  "ch": 0,
+  "sc": 52,
+  "tr": "B"
  },
  {
   "id": "BQIYRgwKTEMSJIq8",
@@ -10599,7 +11019,9 @@
   "r": 5.0,
   "rv": 105,
   "t": "fitness",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "954gR8oNAQvWSkEI",
@@ -10618,7 +11040,9 @@
   "r": 5.0,
   "rv": 104,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "Z754gRd9J1oX3Fmc",
@@ -10637,7 +11061,9 @@
   "r": 4.9,
   "rv": 101,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 61,
+  "tr": "B"
  },
  {
   "id": "_QIYRBxV_Ysvuhg0",
@@ -10656,7 +11082,9 @@
   "r": 5.0,
   "rv": 93,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "_QIYRLJQUB1ngaFo",
@@ -10675,7 +11103,9 @@
   "r": 4.7,
   "rv": 93,
   "t": "fitness",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "654gRkgIispxGMnY",
@@ -10694,7 +11124,9 @@
   "r": 4.1,
   "rv": 92,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 61,
+  "tr": "B"
  },
  {
   "id": "HQIYRaiNQQ8gdkvA",
@@ -10713,7 +11145,9 @@
   "r": 5.0,
   "rv": 88,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "jBQIYRWEzHmC8xEQ",
@@ -10732,7 +11166,9 @@
   "r": 5.0,
   "rv": 87,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "SK4cRTp1BYIuYlTk",
@@ -10751,7 +11187,9 @@
   "r": 5.0,
   "rv": 87,
   "t": "fitness",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "TK4cRh8GCY47Lp4c",
@@ -10770,7 +11208,9 @@
   "r": 5.0,
   "rv": 83,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 65,
+  "tr": "B"
  },
  {
   "id": "SK4cRA31XSChI7E4",
@@ -10789,7 +11229,9 @@
   "r": 4.8,
   "rv": 81,
   "t": "fitness",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "BQIYRLwYYyszV4Pw",
@@ -10808,7 +11250,9 @@
   "r": 5.0,
   "rv": 81,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "NK4cRijlXXlrLJoc",
@@ -10827,7 +11271,9 @@
   "r": 5.0,
   "rv": 77,
   "t": "fitness",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "xK4cRc65opqZEtjA",
@@ -10846,7 +11292,9 @@
   "r": 5.0,
   "rv": 75,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "x54gRanv3vuN9gx4",
@@ -10865,7 +11313,9 @@
   "r": 4.9,
   "rv": 74,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "EQIYRmqJdVH7wwO0",
@@ -10884,7 +11334,9 @@
   "r": 4.9,
   "rv": 72,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "3HQIYR0_hLRuUwek",
@@ -10903,7 +11355,9 @@
   "r": 4.9,
   "rv": 70,
   "t": "other",
-  "ch": 0
+  "ch": 0,
+  "sc": 47,
+  "tr": "C"
  },
  {
   "id": "_QIYR2T9olPxK4qI",
@@ -10922,7 +11376,9 @@
   "r": 4.9,
   "rv": 68,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "754gRVQ_TrS7zq3Y",
@@ -10941,7 +11397,9 @@
   "r": 4.9,
   "rv": 68,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "NK4cR0UHB_zDOlB4",
@@ -10960,7 +11418,9 @@
   "r": 4.8,
   "rv": 66,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "TK4cRghlTZ1k37l0",
@@ -10979,7 +11439,9 @@
   "r": 4.9,
   "rv": 65,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "HQIYRsJY1QnQj7pw",
@@ -10998,7 +11460,9 @@
   "r": 4.9,
   "rv": 64,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "TK4cRnxdgUb2hpKQ",
@@ -11017,7 +11481,9 @@
   "r": 5.0,
   "rv": 63,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 51,
+  "tr": "B"
  },
  {
   "id": "4WEYRkEpC7OsV3lA",
@@ -11036,7 +11502,9 @@
   "r": 5.0,
   "rv": 63,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "x54gRosf7yWbQ2q0",
@@ -11055,7 +11523,9 @@
   "r": 5.0,
   "rv": 62,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "PHQIYRwapn6M9Dzs",
@@ -11074,7 +11544,9 @@
   "r": 5.0,
   "rv": 62,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "SK4cRQwzWeZUFQD4",
@@ -11093,7 +11565,9 @@
   "r": 4.7,
   "rv": 58,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "_54gRGo7vvpJauLU",
@@ -11112,7 +11586,9 @@
   "r": 5.0,
   "rv": 57,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "_QIYRODymNItoVhI",
@@ -11131,7 +11607,9 @@
   "r": 4.8,
   "rv": 56,
   "t": "other",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "gTK4cRUgOTRljUQc",
@@ -11150,7 +11628,9 @@
   "r": 4.9,
   "rv": 54,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 64,
+  "tr": "B"
  },
  {
   "id": "AQIYRPBH73eCcZ6E",
@@ -11169,7 +11649,9 @@
   "r": 4.2,
   "rv": 54,
   "t": "coaching",
-  "ch": 1
+  "ch": 1,
+  "sc": 34,
+  "tr": "C"
  },
  {
   "id": "854gR9mUVfNGU39g",
@@ -11188,7 +11670,9 @@
   "r": 4.9,
   "rv": 54,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "NK4cRL6TE_jhNehU",
@@ -11207,7 +11691,9 @@
   "r": 4.7,
   "rv": 53,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "AQIYRO4QbexXi1fg",
@@ -11226,7 +11712,9 @@
   "r": 5.0,
   "rv": 52,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 65,
+  "tr": "B"
  },
  {
   "id": "l54gRkCjk4krcxX4",
@@ -11245,7 +11733,9 @@
   "r": 4.9,
   "rv": 51,
   "t": "other",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "HsTK4cRGUOiA1IZg",
@@ -11264,7 +11754,9 @@
   "r": 5.0,
   "rv": 50,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 72,
+  "tr": "A"
  },
  {
   "id": "_QIYRxCCgjZCevQI",
@@ -11283,7 +11775,9 @@
   "r": 5.0,
   "rv": 50,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 67,
+  "tr": "B"
  },
  {
   "id": "BQIYRvN2H_FChQHI",
@@ -11302,7 +11796,9 @@
   "r": 4.9,
   "rv": 50,
   "t": "fitness",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "AQIYRfw8nzpEZ_ak",
@@ -11321,7 +11817,9 @@
   "r": 5.0,
   "rv": 49,
   "t": "fitness",
-  "ch": 1
+  "ch": 1,
+  "sc": 32,
+  "tr": "C"
  },
  {
   "id": "654gRndAU3o2Tqps",
@@ -11340,7 +11838,9 @@
   "r": 4.8,
   "rv": 48,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 47,
+  "tr": "C"
  },
  {
   "id": "dQkAR6nCqwf0EEpY",
@@ -11359,7 +11859,9 @@
   "r": 4.9,
   "rv": 46,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "LK4cRlLAgwDdDZJ4",
@@ -11378,7 +11880,9 @@
   "r": 4.9,
   "rv": 46,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 52,
+  "tr": "B"
  },
  {
   "id": "FQIYRnR2Qh9UbDG4",
@@ -11397,7 +11901,9 @@
   "r": 5.0,
   "rv": 45,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 62,
+  "tr": "B"
  },
  {
   "id": "PK4cRcgwVSCEiFf0",
@@ -11416,7 +11922,9 @@
   "r": 5.0,
   "rv": 45,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 39,
+  "tr": "C"
  },
  {
   "id": "h54gRgNtscuQnsHA",
@@ -11435,7 +11943,9 @@
   "r": 4.8,
   "rv": 45,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 54,
+  "tr": "B"
  },
  {
   "id": "nQYYR6AbhvcQ5Jd8",
@@ -11454,7 +11964,9 @@
   "r": 5.0,
   "rv": 45,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "d54gRaPkR9s4SaMk",
@@ -11473,7 +11985,9 @@
   "r": 4.9,
   "rv": 43,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 46,
+  "tr": "C"
  },
  {
   "id": "754gRMjmKshDRdYs",
@@ -11492,7 +12006,9 @@
   "r": 5.0,
   "rv": 42,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "754gRwJWzrua5qmM",
@@ -11511,7 +12027,9 @@
   "r": 5.0,
   "rv": 41,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "ll54gR8rGFus7tq4",
@@ -11530,7 +12048,9 @@
   "r": 4.8,
   "rv": 40,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "_QIYRMRrZDzzkUMA",
@@ -11549,7 +12069,9 @@
   "r": 4.9,
   "rv": 36,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "_QIYRJ0eQ7Mvnnfk",
@@ -11568,7 +12090,9 @@
   "r": 4.0,
   "rv": 36,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 51,
+  "tr": "B"
  },
  {
   "id": "sSK4cRUN8bqy_8TU",
@@ -11587,7 +12111,9 @@
   "r": 4.6,
   "rv": 36,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 48,
+  "tr": "C"
  },
  {
   "id": "TK4cRfvv5Ac4kjGY",
@@ -11606,7 +12132,9 @@
   "r": 5.0,
   "rv": 31,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "GQIYRvToLSHJyfd4",
@@ -11625,7 +12153,9 @@
   "r": 4.4,
   "rv": 30,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 54,
+  "tr": "B"
  },
  {
   "id": "l54gR0y5SEyMy96g",
@@ -11644,7 +12174,9 @@
   "r": 5.0,
   "rv": 29,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "NK4cRZR2nWCdAspw",
@@ -11663,7 +12195,9 @@
   "r": 5.0,
   "rv": 29,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "754gR7rtxpOfZohM",
@@ -11682,7 +12216,9 @@
   "r": 5.0,
   "rv": 29,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 38,
+  "tr": "C"
  },
  {
   "id": "TK4cRQDWBA56jhY8",
@@ -11701,7 +12237,9 @@
   "r": 5.0,
   "rv": 29,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 54,
+  "tr": "B"
  },
  {
   "id": "ts1IRR3h95n1d864",
@@ -11720,7 +12258,9 @@
   "r": 4.8,
   "rv": 26,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 47,
+  "tr": "C"
  },
  {
   "id": "dtQJCIRIXw6DQyUw",
@@ -11739,7 +12279,9 @@
   "r": 5.0,
   "rv": 25,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 59,
+  "tr": "B"
  },
  {
   "id": "dxK4cR9mJG2RSF_E",
@@ -11758,7 +12300,9 @@
   "r": 4.8,
   "rv": 23,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "7AQIYRkbopRzra3U",
@@ -11777,7 +12321,9 @@
   "r": 4.9,
   "rv": 21,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "rK4cRo8HAyzaQ_Kg",
@@ -11796,7 +12342,9 @@
   "r": 5.0,
   "rv": 20,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 62,
+  "tr": "B"
  },
  {
   "id": "554gRkKKVU2YALB0",
@@ -11815,7 +12363,9 @@
   "r": 5.0,
   "rv": 20,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 57,
+  "tr": "B"
  },
  {
   "id": "AQIYRJ5nCoCOXEl4",
@@ -11834,7 +12384,9 @@
   "r": 3.9,
   "rv": 20,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 49,
+  "tr": "C"
  },
  {
   "id": "hMHa0RZFgDmJsMe4",
@@ -11853,7 +12405,9 @@
   "r": 5.0,
   "rv": 19,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "CIyMRtrsqWqJ0qN0",
@@ -11872,7 +12426,9 @@
   "r": 5.0,
   "rv": 18,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "8IksRH3fxFeQOb1g",
@@ -11891,7 +12447,9 @@
   "r": 5.0,
   "rv": 17,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "654gR9cmkPbSR78Q",
@@ -11910,7 +12468,9 @@
   "r": 5.0,
   "rv": 16,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 40,
+  "tr": "C"
  },
  {
   "id": "_BQIYRwf5q44lw84",
@@ -11929,7 +12489,9 @@
   "r": 5.0,
   "rv": 15,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "BQIYRPvE6oCB2ljs",
@@ -11948,7 +12510,9 @@
   "r": 5.0,
   "rv": 13,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 40,
+  "tr": "C"
  },
  {
   "id": "cNK4cRzpMRPQyL1U",
@@ -11967,7 +12531,9 @@
   "r": 4.7,
   "rv": 12,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "yDwkRPVvs385DGrQ",
@@ -11986,7 +12552,9 @@
   "r": 5.0,
   "rv": 11,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 47,
+  "tr": "C"
  },
  {
   "id": "7HQIYRacQhOGKbeQ",
@@ -12005,7 +12573,9 @@
   "r": 5.0,
   "rv": 11,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 48,
+  "tr": "C"
  },
  {
   "id": "TK4cRpB4VYf7sOHI",
@@ -12024,7 +12594,9 @@
   "r": 5.0,
   "rv": 10,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 48,
+  "tr": "C"
  },
  {
   "id": "1l54gRSzeYnbPdMw",
@@ -12043,7 +12615,9 @@
   "r": 4.9,
   "rv": 10,
   "t": "fitness",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "TK4cRRlVj8O3IlbQ",
@@ -12062,7 +12636,9 @@
   "r": 5.0,
   "rv": 9,
   "t": "clinic",
-  "ch": 0
+  "ch": 0,
+  "sc": 55,
+  "tr": "B"
  },
  {
   "id": "7QIYRBNuR4YrcZnk",
@@ -12081,7 +12657,9 @@
   "r": 5.0,
   "rv": 8,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 50,
+  "tr": "B"
  },
  {
   "id": "SK4cRhAfDlpiI7WM",
@@ -12100,7 +12678,9 @@
   "r": 4.5,
   "rv": 8,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 31,
+  "tr": "C"
  },
  {
   "id": "ERl54gRqBQKxPNF8",
@@ -12119,7 +12699,9 @@
   "r": 5.0,
   "rv": 7,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 48,
+  "tr": "C"
  },
  {
   "id": "1K4cRThOyYQ0YQBo",
@@ -12138,7 +12720,9 @@
   "r": 4.7,
   "rv": 3,
   "t": "real_estate",
-  "ch": 0
+  "ch": 0,
+  "sc": 42,
+  "tr": "C"
  },
  {
   "id": "7BQIYRJbQTfRzbJc",
@@ -12157,7 +12741,9 @@
   "r": 0.0,
   "rv": 0,
   "t": "coaching",
-  "ch": 0
+  "ch": 0,
+  "sc": 38,
+  "tr": "C"
  },
  {
   "id": "HQIYRgl_0ZVsauNI",
@@ -12176,6 +12762,8 @@
   "r": 0.0,
   "rv": 0,
   "t": "spa",
-  "ch": 0
+  "ch": 0,
+  "sc": 32,
+  "tr": "C"
  }
 ]
